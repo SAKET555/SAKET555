@@ -1,5 +1,5 @@
 # 💫 About Me:
-As a Third Year Computer Science Engineering student, I am extremely passionate about using technology as a tool to create a global impact. My areas of interest fall within the realm of Full Stack Development, Artificial Intelligence, and Cybersecurity. I aim to create applications that are not only highly functional and intelligent but also secure. As a member of the tech community who believes in the power of collaboration, I am currently on a mission to contribute to the open source community by using my skills to solve problems that really require the immediate solutions
+As a Fourth Year Computer Science Engineering student, I am extremely passionate about using technology as a tool to create a global impact. My areas of interest fall within the realm of Full Stack Development, Artificial Intelligence, and Cybersecurity. I aim to create applications that are not only highly functional and intelligent but also secure. As a member of the tech community who believes in the power of collaboration, I am currently on a mission to contribute to the open source community by using my skills to solve problems that really require the immediate solutions
 
 
 ## 🌐 Socials:
